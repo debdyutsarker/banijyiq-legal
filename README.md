@@ -1,0 +1,1 @@
+# banijyiq-legal
