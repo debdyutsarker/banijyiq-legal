@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Banijyiq User Manual</title><style>
+:root { color-scheme: light dark; --bg: #f4f7f5; --card: #fff; --text: #17231e; --soft: #5d6e67; --line: #dfe7e3; --go: #0b6b49; --tint: #fdf4dc; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0f1714; --card: #17211d; --text: #e6eeea; --soft: #9fb0a8; --line: #2a3833; --go: #5fd3a4; --tint: #33290f; } }
+* { box-sizing: border-box; } html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+body { margin: 0; font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+header { background: linear-gradient(135deg, #0d3e2e, #127a56); color: #fff; padding: 32px 24px; }
+header > div, .wrap { max-width: 1120px; margin: 0 auto; } header img { height: 44px; display: block; margin-bottom: 20px; }
+h1 { margin: 0; font-size: 32px; line-height: 1.2; } header p { margin: 6px 0 18px; color: #dedbc4; }
+header a { display: inline-block; background: #fff; color: #0b5d42; font-weight: 600; text-decoration: none; border-radius: 999px; padding: 10px 20px; }
+.wrap { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 32px; padding: 24px; align-items: start; }
+nav { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto; font-size: 14px; } nav a { display: block; color: var(--text); text-decoration: none; padding: 7px 10px; border-radius: 8px; }
+nav a:hover { background: var(--card); color: var(--go); } main { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 8px 32px 32px; min-width: 0; }
+h2 { font-size: 26px; line-height: 1.25; color: var(--go); margin: 32px 0 12px; padding-top: 24px; border-top: 1px solid var(--line); } h2:first-child { border: 0; padding-top: 0; }
+h3 { font-size: 18px; color: var(--go); margin: 24px 0 6px; } p { margin: 0 0 12px; } ul, ol { padding-left: 24px; margin: 0 0 14px; } li { margin: 0 0 6px; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 16px; } th, td { text-align: left; vertical-align: top; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+th { color: var(--soft); font-size: 14px; } td:first-child { width: 34%; font-weight: 600; } main a { color: var(--go); }
+figure { margin: 16px 0; text-align: center; } figure img { max-width: 100%; max-height: 640px; height: auto; border: 1px solid var(--line); border-radius: 12px; } figcaption, .muted { color: var(--soft); font-size: 14px; }
+aside { background: var(--tint); border-left: 4px solid #c9a14a; border-radius: 8px; padding: 12px 16px; margin: 12px 0 16px; }
+@media (max-width: 860px) { .wrap { grid-template-columns: minmax(0, 1fr); padding: 12px; gap: 12px; } nav { position: static; max-height: none; } main { padding: 4px 16px 24px; } }
+</style></head><body><header><div><img src="banijyiq.webp" alt="Banijyiq"><h1>User Manual</h1><p>For app version 1.0 · Updated 31 December 2026 · M.A.D.S. India</p><a href="Banijyiq_User_Manual.pdf" download>Download PDF</a></div></header><div class="wrap"><nav><a href="#c1">1. Start Here</a><a href="#c2">2. The Rules To Remember</a><a href="#c3">3. Setting Up A New Business</a><a href="#c4">4. Signing In And PINs</a><a href="#c5">5. A Normal Day</a><a href="#c6">6. New Bill</a><a href="#c7">7. Orders And Tables</a><a href="#c8">8. Bills, Cancels And Refunds</a><a href="#c9">9. The Cash Drawer</a><a href="#c10">10. The Menu</a><a href="#c11">11. Stock And Purchases</a><a href="#c12">12. Customers, Points And Dues</a><a href="#c13">13. Offers And Rewards</a><a href="#c14">14. The Customer App And Messages</a><a href="#c15">15. Staff And Roles</a><a href="#c16">16. Attendance And Leave</a><a href="#c17">17. Salaries</a><a href="#c18">18. Dashboard And Reports</a><a href="#c19">19. Printing</a><a href="#c20">20. Working Without The Internet</a><a href="#c21">21. Practice Mode</a><a href="#c22">22. Settings, One By One</a><a href="#c23">23. Keeping It Safe</a><a href="#c24">24. When Something Goes Wrong</a></nav><main><h2 id="c1">1. Start Here</h2>
+<p>Banijyiq runs the counter of a cafe, restaurant or shop: bills, orders, the cash drawer, the menu, stock, staff, customers and reports. It is made for a tablet and works on a phone too.</p>
+<h3>Three things to know first</h3>
+<ul>
+<li><b>It works without the internet.</b> Everything is saved on the device first and goes to the server when it can.</li>
+<li><b>Every person has their own PIN.</b> Each bill, refund and change keeps the name of who made it.</li>
+<li><b>A saved bill is never changed or deleted.</b> A mistake is put right with a cancel or a refund, which is recorded.</li>
+</ul>
+<h3>The top strip and the menu</h3>
+<table>
+<tr><th>Where</th><th>What it does</th></tr>
+<tr><td>Tablet F, Phone F</td><td>This device's letter. Its bill numbers start with the same letter.</td></tr>
+<tr><td>Help (the open book)</td><td>Opens this manual at the chapter of the page you are on.</td></tr>
+<tr><td>Online, Offline, Server Not Reachable</td><td>The connection. You can bill in all three.</td></tr>
+<tr><td>Your name</td><td>My Profile: your times, your details, Change PIN.</td></tr>
+<tr><td>Open Day, Close Day</td><td>Starts and ends the cash drawer's day.</td></tr>
+<tr><td>Clock</td><td>Clock in or out.</td></tr>
+<tr><td>Switch</td><td>Back to Who's Working?, for the next person.</td></tr>
+</table>
+<p>The side menu (at the bottom on a phone) has Home, New Bill, Sales, Menu, Customers, Staff, Reports and Settings. You see only the pages your role may open. On a phone, Open Day, Clock, Help and Switch are under More, the three lines at the top.</p>
+<figure><img loading="lazy" width="301" height="640" src="pictures/phone-new-bill.jpg" alt="New Bill on a phone"><figcaption>New Bill on a phone: the menu is at the bottom, View Bill opens the bill</figcaption></figure>
+<h3>Dates</h3>
+<p>Every date field takes a date in two ways: type the digits (31122026 becomes 31-12-2026), or tap the small calendar at its end and tap the day.</p>
+<ul>
+<li>The arrows go a month back or ahead. For a date far away, tap the month at the top, then the year.</li>
+<li>Pale days can't be chosen there, such as a day to come for a past bill.</li>
+<li>In Attendance, tap the date between the two arrows to open the calendar.</li>
+<li>For a customer's birthday the calendar asks only the day and month. Type the year after it if you know it.</li>
+</ul>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/calendar.jpg" alt="The calendar"><figcaption>The calendar: today has a ring, the day in the field is green</figcaption></figure>
+<h3>Search</h3>
+<p>Can't find something? Settings has a search that finds every setting and every page, also by common words such as "wifi" or "khata".</p>
+
+<h2 id="c2">2. The Rules To Remember</h2>
+<p>Print this page and keep it at the counter.</p>
+<h3>For everyone</h3>
+<ol>
+<li>Use only your own PIN, and never tell it to anyone. Tap <b>Switch</b> when you leave the counter.</li>
+<li>Open the day before the first bill, with the cash really in the drawer.</li>
+<li>Take the money first, then save the bill. For UPI, look for the money in the UPI app: the QR code only asks for it.</li>
+<li>Check the total and the way it was paid before you save. A saved bill can't be changed.</li>
+<li>Write a true reason for every cancel, refund, waste and cash taken out.</li>
+<li>Add a customer only after they agree to be kept.</li>
+<li>Count the drawer before you look at any figures, and close the day every night.</li>
+</ol>
+<h3>For the owner</h3>
+<ol>
+<li>Keep the Master PIN and the account password to yourself, in a safe place. Don't use the same one twice.</li>
+<li>Look at the Day Check every night. Every line should be green, or you should know why it isn't.</li>
+<li>Connect every device to the internet at least once a week. After 7 days without it, billing stops until it connects.</li>
+<li>Keep the date and time of each device on automatic. If its clock is moved back, billing stops.</li>
+<li>Never sign out, reset or sell a tablet while anything waits to upload. Settings must say <b>All Uploaded</b>.</li>
+<li>A tablet is lost or stolen: remove it at once, in Settings > Tablets, from another device.</li>
+<li>Someone leaves: switch them off in Staff on the same day.</li>
+</ol>
+<aside>GST, prices and tax returns are the business's own responsibility. Banijyiq does the arithmetic from your settings; ask your accountant which settings are right for you.</aside>
+
+<h2 id="c3">3. Setting Up A New Business</h2>
+<p>Your login (an email and a password) is made for you by M.A.D.S. India. You need the internet for the first sign-in.</p>
+<ol>
+<li>Open the app, type the email and password, and tap <b>Sign In</b>.</li>
+<li>Type your name and choose your <b>Master PIN</b>: 4 digits, entered twice. PINs that are easy to guess are refused.</li>
+<li>Pick your business type: Cafe, Restaurant, Bakery, Quick Service or Cloud Kitchen. The app then suggests settings, job roles and a menu to start from.</li>
+<li>Fill in the address, phone and FSSAI number for the bill, and GST if you are registered.</li>
+<li>Choose the menu groups you want and type the prices, or tap <b>Start Empty</b>. Prices shown in red need your check.</li>
+<li>The Dashboard then has a <b>Getting Started</b> card with what is left to do, such as the printer and the staff.</li>
+</ol>
+<h3>Before your first real day</h3>
+<ol>
+<li>Choose the printer in Settings > Bills And Printing and make a <b>Test Print</b>.</li>
+<li>Look at <b>Bill Preview</b>: name, address, GSTIN and footer.</li>
+<li>Add your staff, with their roles and PINs.</li>
+<li>Do a day in <b>Practice Mode</b> (see the chapter "Practice Mode").</li>
+</ol>
+<aside>A second tablet or phone: install the app and sign in with the same login. It gets a letter of its own, and the menu, staff, customers and past bills come down by themselves.</aside>
+
+<h2 id="c4">4. Signing In And PINs</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/who-is-working.jpg" alt="Who's Working?"><figcaption>Who's Working?: tap your name, then type your PIN</figcaption></figure>
+<ol>
+<li>On <b>Who's Working?</b>, tap your name and type your 4-digit PIN.</li>
+<li>If you haven't clocked in yet, the app asks whether to clock you in too.</li>
+<li>When you leave the counter, tap <b>Switch</b>.</li>
+</ol>
+<ul>
+<li><b>Wrong PIN:</b> after 5 wrong tries that person is locked on that device for 5 minutes.</li>
+<li><b>One PIN, every device:</b> a new PIN reaches the business's other devices when they are online.</li>
+<li><b>Staff forgot their PIN:</b> the owner sets a new one in Staff > Edit.</li>
+<li><b>An owner forgot theirs:</b> tap your name, then <b>Forgot PIN</b>. It needs the account password and the internet.</li>
+<li><b>To change your own PIN:</b> tap your name at the top, then Change PIN.</li>
+</ul>
+<aside>Nobody can look up a PIN, not even us. Only a scrambled form of it is kept.</aside>
+
+<h2 id="c5">5. A Normal Day</h2>
+<h3>Morning</h3>
+<ol>
+<li>Everyone clocks in.</li>
+<li>Count the cash in the drawer and tap <b>Open Day</b>. The app offers last night's count; correct it if it is different.</li>
+<li>Look at the Dashboard: <b>Low Stock</b>, <b>Expiring Soon</b> and any birthday wishes to send.</li>
+<li>Mark what isn't there today as Sold Out, in Menu > Items.</li>
+</ol>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/open-day.jpg" alt="Open Day"><figcaption>Open Day: until the day is open, New Bill says Open The Cash Drawer First</figcaption></figure>
+<h3>During the day</h3>
+<ul>
+<li>Bill in New Bill. For dine-in, place the order and take the money at the end.</li>
+<li>Record cash that goes out or comes in, on the Cash Drawer page.</li>
+<li>Record purchases, waste and expenses as they happen.</li>
+</ul>
+<h3>Night</h3>
+<ol>
+<li>See that no order is left open, in Sales > Orders.</li>
+<li>Tap <b>Close Day</b>, count the cash and type the count.</li>
+<li>Go through the <b>Day Check</b>, then print it or send it on WhatsApp.</li>
+<li>Everyone clocks out.</li>
+</ol>
+
+<h2 id="c6">6. New Bill</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/new-bill.jpg" alt="New Bill"><figcaption>New Bill: the menu on the left, the current bill on the right</figcaption></figure>
+<ol>
+<li>Tap the items. Tap again for one more, or use the minus and plus on the bill.</li>
+<li>An item with sizes or add-ons opens a small sheet: choose, set the quantity, add a note such as "Less Sugar", and tap <b>Add</b>.</li>
+<li>Choose a <b>Table</b>, or leave Takeaway / Counter. If Order Types is on, choose Dine In, Takeaway or Parcel.</li>
+<li>Add the <b>Customer</b> if they want points or the bill on WhatsApp: type the number, and known customers appear from the 4th digit.</li>
+<li>Add a discount, an offer or points if there is one.</li>
+<li>Tap <b>Pay</b>.</li>
+</ol>
+<h3>Finding items</h3>
+<ul>
+<li>Use the category buttons, <b>Popular</b>, or Search Items.</li>
+<li><b>Filter</b> shows one food type (Veg, Vegan, Non-Veg) and leaves out chosen allergens.</li>
+<li>The small <b>i</b> on an item shows what it contains, its calories and its description.</li>
+</ul>
+<h3>Taking the money</h3>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/payment.jpg" alt="Payment"><figcaption>Payment: type the cash given and the app shows the change to return</figcaption></figure>
+<table>
+<tr><th>Way</th><th>What to do</th></tr>
+<tr><td>Cash</td><td>Type or tap the cash given. Return the change shown.</td></tr>
+<tr><td>UPI</td><td>With a UPI ID in Settings, a QR code opens with the exact amount. Check your UPI app, then tap UPI Received.</td></tr>
+<tr><td>Card</td><td>Take it on your card machine first, then save the bill.</td></tr>
+<tr><td>Mixed</td><td>Part cash and part UPI or card. The parts add up to the total.</td></tr>
+<tr><td>Due</td><td>Pay later, for a known customer, up to the limit. Only for people the owner allows.</td></tr>
+<tr><td>Complimentary</td><td>Nothing to pay; a reason is needed. Only for people the owner allows.</td></tr>
+</table>
+<p><b>Split Bill</b> divides the total equally between people, or by item, with a bill for each. Every share can be paid in its own way.</p>
+<p>Tap <b>Save Bill</b>, or <b>Print Bill</b> to save and print.</p>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/bill-saved.jpg" alt="Bill Saved"><figcaption>Bill Saved: the token to call out, and the bill to print or send on WhatsApp</figcaption></figure>
+<aside>The UPI QR code can't tell whether the money came. Look at the UPI app or listen to the sound box before you tap UPI Received.</aside>
+
+<h2 id="c7">7. Orders And Tables</h2>
+<p>For guests who eat first and pay later. Switch it on in Settings > Billing: <b>Place Order, Pay Later</b>, and <b>Tables</b> with your Table List.</p>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/orders.jpg" alt="Orders"><figcaption>Orders: every open order, how long it has waited and what it comes to</figcaption></figure>
+<ol>
+<li>In New Bill, add the items, choose the table and tap <b>Place Order</b>. The kitchen slip prints if Kitchen Slips is on.</li>
+<li>To add more: Sales > Orders, open the order, add items and tap <b>Update Order</b>. Only the new items go to the kitchen.</li>
+<li>When they want to pay, open the order and tap <b>Pay</b>.</li>
+</ol>
+<ul>
+<li><b>Change Table</b> moves an order. If the other table has an order too, the two are joined into one bill.</li>
+<li><b>Taking off an item</b> that was already placed, or cancelling an order, asks for a reason and tells the kitchen.</li>
+<li>The <b>Tables</b> tab shows which tables are free and which are busy.</li>
+</ul>
+<aside>An open order stays on the device it was placed on. Take the payment there.</aside>
+
+<h2 id="c8">8. Bills, Cancels And Refunds</h2>
+<p>Sales > Bills has every bill. Choose Today, Another Day or All, search by bill number, token or customer, or show one way of paying only.</p>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/bill-details.jpg" alt="A bill"><figcaption>A bill with its buttons: Preview, Print Again, WhatsApp, Refund and Cancel Bill</figcaption></figure>
+<h3>Which one to use</h3>
+<table>
+<tr><th>What happened</th><th>Use</th></tr>
+<tr><td>The whole bill is wrong, or nothing was served</td><td>Cancel Bill</td></tr>
+<tr><td>Some items are returned</td><td>Refund, Customer Changed Mind</td></tr>
+<tr><td>We made or billed something wrongly</td><td>Refund, Our Mistake</td></tr>
+<tr><td>It was paid another way than saved</td><td>Cancel Bill, then make it again</td></tr>
+</table>
+<h3>To refund</h3>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/refund.jpg" alt="Refund"><figcaption>Refund: choose the items, whose doing it was, and how the money goes back</figcaption></figure>
+<ol>
+<li>Open the bill and tap <b>Refund</b>.</li>
+<li>Choose the items and how many of each.</li>
+<li>Choose <b>Customer Changed Mind</b> or <b>Our Mistake</b>.</li>
+<li>Choose how the money goes back, and type a reason.</li>
+<li>Someone without the right to refund needs the owner's PIN.</li>
+</ol>
+<ul>
+<li><b>Customer Changed Mind:</b> the bill is worked out again with only the items they keep. If an offer no longer fits, it is taken off, so the money back can be less than the item's price.</li>
+<li><b>Our Mistake:</b> the item's whole share goes back, and the customer loses nothing of the offer.</li>
+<li>Points earned on returned items are taken back, and points used are given back.</li>
+</ul>
+<p>Your refund policy is in Settings > Account And About > Refund Policy. You can print it and share it.</p>
+<ul>
+<li><b>With a customer app of your own:</b> it is the refund page made for your business on the web. The tablet keeps a copy, so it also opens with no internet. If you change your refund or points rules in Settings, ask us to change the page too.</li>
+<li><b>Without one:</b> it is written from your own settings, and you can add your <b>Own Lines</b>.</li>
+</ul>
+<aside>Two devices without internet can both refund the same bill. If a warning says May Already Have Been Given Back, check with the other counter before you give money.</aside>
+
+<h2 id="c9">9. The Cash Drawer</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/cash-drawer.jpg" alt="Cash Drawer"><figcaption>Cash Drawer: today's cash on the left, the past days and their differences on the right</figcaption></figure>
+<h3>Cash In and Cash Out</h3>
+<p>Record every rupee that goes in or out without a bill: change from the bank, milk bought from the drawer, cash taken home. Choose a reason and type a note. Purchases, expenses and salaries paid in cash can be taken from the drawer on their own pages; don't enter them here again.</p>
+<h3>Close Day</h3>
+<ol>
+<li>Tap <b>Close Day</b> and count the drawer: how many of each note, and the coins.</li>
+<li>Tap <b>Check Count</b>. Only now does the app show what it expected.</li>
+<li>If it doesn't match, tap <b>Count Again</b>. If it still doesn't, type a note and close.</li>
+</ol>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/close-day.jpg" alt="Close Day"><figcaption>Counted, expected and the difference. Here the drawer is short</figcaption></figure>
+<h3>Day Check</h3>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/day-check.jpg" alt="Day Check"><figcaption>Day Check opens by itself after Close Day</figcaption></figure>
+<table>
+<tr><th>Line</th><th>What it should say</th></tr>
+<tr><td>Bills On Server</td><td>The same number and total here and on the server</td></tr>
+<tr><td>Waiting To Upload</td><td>All Uploaded</td></tr>
+<tr><td>Cash</td><td>Expected and counted are the same</td></tr>
+<tr><td>UPI</td><td>Tap UPI Check and tick each payment you find in your UPI app</td></tr>
+<tr><td>Card</td><td>The same as the total on the card machine</td></tr>
+</table>
+<aside>If yesterday wasn't closed, the app asks you to close it before today's first bill. Count what is in the drawer now, before today's sales.</aside>
+
+<h2 id="c10">10. The Menu</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/items.jpg" alt="Items"><figcaption>Items: the switch makes an item Sold Out or available at once</figcaption></figure>
+<h3>Add or change an item</h3>
+<ol>
+<li>Menu > Items > <b>Add Item</b>, or the pencil beside an item.</li>
+<li>Type the name, choose the category and type the price.</li>
+<li>Choose <b>Made Here</b> (it can have a recipe) or <b>Ready To Sell</b> (bought and sold as it is, counted in pieces).</li>
+<li>Add sizes and add-ons, each with its price, if it has them.</li>
+<li>Add a photo, a description, the food type, what it contains, and tags such as Popular, New or Chef's Special.</li>
+<li>Tap <b>Save</b>.</li>
+</ol>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/edit-item.jpg" alt="Edit Item"><figcaption>Edit Item opens beside the list</figcaption></figure>
+<ul>
+<li><b>Categories</b> adds, renames and switches off categories, and says whether each one goes to the kitchen.</li>
+<li><b>Arrange</b> changes the order: hold a line and drag it.</li>
+<li><b>To Check</b> lists items whose marks don't fit, such as Veg with egg, or a missing allergen.</li>
+<li><b>Remove Item</b> takes it off the menu. Old bills keep it, and it can be put back from Removed.</li>
+</ul>
+<aside>Mark allergens truly: customers rely on them. A new price counts from the next bill; it never changes an old one.</aside>
+<h3>Recipes</h3>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/recipes.jpg" alt="Recipes"><figcaption>Recipes: ingredients, cost, margin and the price for your Food Cost Target</figcaption></figure>
+<p>A recipe says what one item takes from stock. Each bill then takes it off by itself, and you see what the item really costs. Add the method too, so that everyone makes it the same way. For something made in a tray, make a batch recipe: the whole tray, and how many pieces it gives.</p>
+<h3>Nutrition</h3>
+<p>For the owner. Type the calories, protein, carbs, sugar and fat of each stock item from its pack; a menu item's figures follow from its recipe. <b>Fill Typical Values</b> gives a start; check them against the packs.</p>
+
+<h2 id="c11">11. Stock And Purchases</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/stock.jpg" alt="Stock"><figcaption>Stock: what is left, about how many days it will last, and when to warn</figcaption></figure>
+<h3>Starting</h3>
+<ol>
+<li>Add your stock items with <b>Add Stock Item</b>: name, unit and the amount to warn at.</li>
+<li>Tap <b>Opening Count</b> and count everything once.</li>
+<li>Write the recipes, so that sales take stock off.</li>
+</ol>
+<h3>Every day</h3>
+<table>
+<tr><th>What happened</th><th>Where</th></tr>
+<tr><td>Goods arrived</td><td>Purchases > New Purchase, with the expiry date</td></tr>
+<tr><td>Something was spilt, burnt or expired</td><td>Stock > the item > Waste, with a reason</td></tr>
+<tr><td>You baked a tray</td><td>Stock > the item > Made A Batch</td></tr>
+<tr><td>Supplies such as paper rolls were used</td><td>Stock > the item > Use</td></tr>
+<tr><td>The count is different from the app's</td><td>Stock > the item > Count Fix</td></tr>
+</table>
+<p>The Dashboard warns of <b>Low Stock</b>, and of goods that expire within 7 days in <b>Expiring Soon</b>.</p>
+<h3>Purchases</h3>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/purchases.jpg" alt="Purchases"><figcaption>Purchases: what was bought, from whom, and what is still to pay</figcaption></figure>
+<ul>
+<li><b>Purchases:</b> each supplier bill, paid now or later. Pay settles one that is due.</li>
+<li><b>Expenses:</b> rent, electricity, repairs and equipment, with the warranty date if there is one.</li>
+<li><b>Suppliers:</b> their phone, GSTIN, history and what you owe them.</li>
+<li><b>Buying List:</b> what runs low and how much to buy. Print it or share it.</li>
+</ul>
+<aside>Enter goods for the kitchen as a purchase, never as an expense too. Otherwise the cost is counted twice.</aside>
+
+<h2 id="c12">12. Customers, Points And Dues</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/customers.jpg" alt="Customers"><figcaption>Customers: visits, points and spend. Search by name or number</figcaption></figure>
+<ul>
+<li><b>Add Customer</b> needs a mobile number, a name and the tick that the customer has agreed.</li>
+<li>Tap a customer for their page: Edit Details, New Bill, Send Offer, their bills, points, likes, birthday and anniversary.</li>
+<li><b>Not Seen In 30 Days</b> and <b>Not In App</b> show whom to invite back.</li>
+<li><b>Switch Off</b> hides a customer. The owner can then <b>Remove For Good</b> when a customer asks for it; this can't be undone.</li>
+</ul>
+<h3>Points</h3>
+<p>Customers earn points on paid bills and use them on a later one. On New Bill, tap <b>Points</b> and type how many. The rules are in Customers > Offers And Rewards > Rewards.</p>
+<h3>Dues (pay later)</h3>
+<ol>
+<li>The owner switches on Customer Dues in Settings > Billing, sets the limit, and allows it for a role.</li>
+<li>On New Bill, add the customer and pay with <b>Due</b>.</li>
+<li>On the customer's page, <b>Receive Payment</b> takes all or part of it, and <b>Send Reminder</b> writes a polite WhatsApp message.</li>
+</ol>
+<h3>Events</h3>
+<p>Customers > Events lists birthdays and anniversaries. <b>Send Wishes</b> goes through the ones due; WhatsApp opens with each message ready, and you press send.</p>
+
+<h2 id="c13">13. Offers And Rewards</h2>
+<p>For the owner: Customers > Offers And Rewards.</p>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/offers.jpg" alt="Offers And Rewards"><figcaption>Offers: what each gives, when, and how often it was used</figcaption></figure>
+<ol>
+<li>Tap <b>New Offer</b> and pick a kind: percent off, amount off, buy and get, a combo price, happy hours or bonus points; or start from Blank Offer.</li>
+<li>Choose what it is for: the whole bill, categories or items.</li>
+<li>Choose the days, the hours and the first and last day.</li>
+<li>Set the limits: uses per customer, uses in all, the most money off.</li>
+<li>Choose <b>Tablet Only</b>, or show it in the customer app, with a banner if you like.</li>
+</ol>
+<ul>
+<li>A bill gets <b>one offer</b>. If two fit, staff choose; the app warns you of offers that overlap.</li>
+<li><b>Coupon Codes</b> lets an offer need a code. Turning it off clears the codes.</li>
+<li><b>Staff Discount</b> sets how much staff may give by hand. A role can have a limit of its own.</li>
+<li><b>New App Users</b> gives a welcome offer after a customer's first sign-in to the customer app.</li>
+</ul>
+<h3>Reward rules</h3>
+<p>Points for an amount spent, what a point is worth, the fewest points to use, the most of a bill they may pay, the smallest bill, a birthday reward, and the visits or spend that make a customer Regular or VIP.</p>
+<aside>Offers run by themselves until their last day. Look at the list at the start of each month and switch off what you no longer want.</aside>
+
+<h2 id="c14">14. The Customer App And Messages</h2>
+<p>If your business has its own customer app, everything for it is in Settings > Customer App.</p>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/customer-messages.jpg" alt="Customer Messages"><figcaption>Customer Messages: the active notifications, with Stop, Resend, Edit and Delete</figcaption></figure>
+<h3>Send a message</h3>
+<ol>
+<li>Tap <b>New Message</b>, and choose where it goes: a Notification, a Startup Card, a Menu Banner, or more than one.</li>
+<li>Type the title and message, and add the pictures.</li>
+<li>Choose <b>Show Until</b>, or No End Date. For anything with a day, such as a festival, give an end.</li>
+<li>Look at the preview, then send.</li>
+</ol>
+<table>
+<tr><th>Button</th><th>What it does</th></tr>
+<tr><td>Pin</td><td>Keeps it on top of your own list. Up to 3.</td></tr>
+<tr><td>Stop</td><td>Ends it now: nobody new gets it. It is kept, to send again later.</td></tr>
+<tr><td>Edit</td><td>Changes the words, banner or end date for customers who haven't received it yet.</td></tr>
+<tr><td>Resend</td><td>Opens it to change, and sends it again as a new message.</td></tr>
+<tr><td>Delete</td><td>Takes it off your list for good: nobody new gets it.</td></tr>
+</table>
+<aside>A customer keeps every message they received, just as it was. Stop, Edit and Delete are only for those who haven't received it yet. So read it twice before you send. You can send 10 in 24 hours.</aside>
+<h3>If a message had a mistake</h3>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/replace-message.jpg" alt="Replace a message"><figcaption>Resend, with Replace The Old One (Mistake) switched on</figcaption></figure>
+<ol>
+<li>Tap <b>Resend</b> on the wrong message, and correct it.</li>
+<li>Switch on <b>Replace The Old One (Mistake)</b>. It is off each time.</li>
+<li>Tap <b>Replace</b>, then <b>Yes, Replace</b>.</li>
+</ol>
+<p>The corrected message goes to everyone, and the wrong one leaves every customer's list. It needs the internet and counts in the 10. Use it only for a mistake. A pop-up already on a phone may stay until the customer clears it.</p>
+<h3>App codes</h3>
+<p>A customer without Truecaller signs in to the app with a code. <b>Send App Code</b> on their page sends it on WhatsApp. The code is for that customer only: never read it out to anyone else.</p>
+<h3>Online Menu and Online Offers</h3>
+<p>These let your own website show your menu and offers. Switch them on and send <b>Copy Details</b> to whoever makes the website. <b>New Key</b> stops the old key at once.</p>
+
+<h2 id="c15">15. Staff And Roles</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/staff.jpg" alt="Staff"><figcaption>Staff: roles, tablet access and whether a PIN is set</figcaption></figure>
+<h3>Add someone</h3>
+<ol>
+<li>Staff > <b>Add Employee</b>: photo, name, roles, weekly off and joining date.</li>
+<li>Choose <b>Tablet Access</b>. Staff can sign in; None means they only clock in, with an Attendance PIN.</li>
+<li>Type a PIN twice and confirm with your own. Let the person change it later in My Profile.</li>
+<li>Fill in the rest over time: ID, bank, emergency contact, medical fitness. The red numbers show what is missing.</li>
+<li>Print or share the <b>Employment Form</b> to be signed.</li>
+</ol>
+<h3>What a role may open</h3>
+<p>Staff > <b>Roles</b> > a role > Page Access. A person with two roles gets the pages of both. As it starts:</p>
+<table>
+<tr><th>Role</th><th>Pages</th></tr>
+<tr><td>Owner</td><td>Everything</td></tr>
+<tr><td>Manager</td><td>All pages except Salaries, Nutrition, and Offers And Rewards</td></tr>
+<tr><td>Cashier, Barista, Server and others</td><td>New Bill, Orders, Bills, Cash Drawer, Recipes and Settings</td></tr>
+</table>
+<p>These are given apart, as they touch money: <b>Complimentary Bills</b>, <b>Cancels And Refunds</b>, <b>Customer Dues</b>, <b>Salaries</b>, <b>Can Give Access</b>, and the role's own discount limit.</p>
+<aside>Give the fewest pages that do the job. Someone without the Customers page sees only the last 4 digits of a customer's number.</aside>
+<p>When someone leaves, open them and switch <b>Active</b> off. Their PIN stops, and their past bills and records stay.</p>
+
+<h2 id="c16">16. Attendance And Leave</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/attendance.jpg" alt="Attendance"><figcaption>Attendance: each person's in-time, out-time and hours for a day</figcaption></figure>
+<ul>
+<li><b>Clock in and out:</b> on Who's Working?, choose Clock In/Out, tap your name and type your PIN. The first time of the day is the in-time and the last one is the out-time.</li>
+<li><b>Waiting For Approval:</b> times clocked with a PIN count once they are approved. Approve All does them together; a rejection needs a reason.</li>
+<li><b>Forgot to clock out:</b> after 12 hours the closing time is used, marked Auto. Set your Business Hours for this.</li>
+<li><b>Add Time</b> adds a missed time, with a reason. <b>Add Leave</b> records leave, half days too.</li>
+<li><b>Closed Days</b> marks holidays, so nobody is counted absent.</li>
+<li><b>Register</b> shows the whole month at once.</li>
+</ul>
+
+<h2 id="c17">17. Salaries</h2>
+<p>Pay is private: only the owner sees this page until they give it to a role.</p>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/salaries.jpg" alt="Salaries"><figcaption>Salaries: days, bonus, advance taken back and what is left to pay</figcaption></figure>
+<ol>
+<li>Set each person's Monthly Pay in Staff > Edit > IDs And Pay.</li>
+<li>Approve the attendance of the month first.</li>
+<li>Choose whether to <b>Cut Pay For Days Absent</b>.</li>
+<li>Open a person and tap <b>Pay Salary</b>. Part payments are fine.</li>
+<li>Send the payslip as text or PDF.</li>
+</ol>
+<ul>
+<li><b>Give Advance:</b> taken back all from the next salary, or a set amount each month.</li>
+<li><b>Festival Bonus:</b> for everyone or chosen people, paid now or with the salary.</li>
+</ul>
+<aside>A salary record is never changed. Check the amount before you tap Pay.</aside>
+
+<h2 id="c18">18. Dashboard And Reports</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/dashboard.jpg" alt="Dashboard"><figcaption>Dashboard: tap any card for its details</figcaption></figure>
+<p>Choose Today, This Week or This Month. <b>Arrange Cards</b>, the small icon beside them, moves and hides cards; each person has their own arrangement.</p>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/reports.jpg" alt="Reports"><figcaption>Reports: choose the dates, then the report</figcaption></figure>
+<table>
+<tr><th>You want to know</th><th>Report</th></tr>
+<tr><td>How the days went</td><td>By Day</td></tr>
+<tr><td>What sells, and what doesn't</td><td>By Item, By Category, Slow Items</td></tr>
+<tr><td>When to have more staff</td><td>Busy Times</td></tr>
+<tr><td>What to match with the bank</td><td>By Payment</td></tr>
+<tr><td>Who gave discounts, and why bills were cancelled</td><td>Discounts, Offers, Refunds, By Staff</td></tr>
+<tr><td>Whether you made a profit</td><td>Costs</td></tr>
+<tr><td>What was used, wasted or bought</td><td>Stock, Waste, Purchases</td></tr>
+<tr><td>Tax for the month</td><td>GST</td></tr>
+</table>
+<h3>Day End and Export</h3>
+<ul>
+<li><b>Day End</b> prints the day's report or sends it on WhatsApp.</li>
+<li><b>Export</b> makes files for Excel: the Sales Workbook, the GST Filing Workbook, bills, customers, salaries and attendance, and the Tally Files for your accountant.</li>
+</ul>
+<aside>An exported file leaves the app's protection. Send it only to people who need it. Let your accountant try the Tally Files in a test company first.</aside>
+
+<h2 id="c19">19. Printing</h2>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/printing.jpg" alt="Bills And Printing"><figcaption>Settings > Bills And Printing</figcaption></figure>
+<h3>Connect the printer</h3>
+<ol>
+<li>Switch the printer on, with paper in it.</li>
+<li>Pair it in Android's Bluetooth settings. The code is often 0000 or 1234; see the printer's own guide.</li>
+<li>In Settings > Bills And Printing, tap Choose, allow Nearby Devices when Android asks, and pick the printer.</li>
+<li>Choose 58 mm or 80 mm paper, and make a <b>Test Print</b>.</li>
+</ol>
+<ul>
+<li><b>Print Each Bill</b> prints without asking.</li>
+<li><b>Cash Drawer</b> opens a drawer connected to the printer on cash bills.</li>
+<li><b>Bill Design</b> has the logo, the top lines and the footer: a thank-you line, your Wi-Fi, social pages and a Google review QR code.</li>
+<li><b>Kitchen:</b> slips for the kitchen, on the same printer or on one of its own.</li>
+</ul>
+<h3>If it doesn't print</h3>
+<ol>
+<li>The bill is saved. Never make it again: open it in Sales > Bills and tap <b>Print Again</b>.</li>
+<li>Check the paper, the cover and the battery. Switch the printer off and on.</li>
+<li>Check that Bluetooth is on, and that no other phone or tablet is connected to the printer.</li>
+<li>Choose the printer again in Settings.</li>
+</ol>
+
+<h2 id="c20">20. Working Without The Internet</h2>
+<p>Billing, orders, the drawer, the menu and printing all go on. The top strip says Offline. When the internet is back, everything uploads by itself.</p>
+<ul>
+<li>Settings > Tablets shows how much waits. <b>Upload Now</b> tries at once.</li>
+<li>A warning comes when bills have waited for more than half an hour.</li>
+<li>Forgot PIN, stopping or deleting a customer message, and removing a tablet need the internet.</li>
+</ul>
+<h3>Two or more devices</h3>
+<ul>
+<li>Bills, refunds, stock and drawer days of the others come down about every 3 minutes while online.</li>
+<li>Each device has its own drawer day and its own bill numbers, such as F/26-27/00037.</li>
+<li>If two people change the same detail at the same time, the later one stays.</li>
+</ul>
+<aside>After 7 days without reaching the server a device stops making bills. What is saved stays safe, and billing starts again as soon as it connects.</aside>
+
+<h2 id="c21">21. Practice Mode</h2>
+<p>For training and for trying things. Practice bills have their own numbers, print PRACTICE - NOT A BILL, take nothing off stock and never come into the real reports or drawer.</p>
+<ol>
+<li>Settings > Tablets > this device > <b>Practice Mode</b>. An amber strip shows on every page.</li>
+<li>Open a practice day and make a cash, a UPI and a mixed bill, one with a discount, one refund and one cancel.</li>
+<li>Close the practice day and read the Day Check.</li>
+<li>Switch Practice Mode <b>off</b>, and see that the amber strip is gone.</li>
+<li>The owner can clear the practice data with their PIN. Real bills are never touched.</li>
+</ol>
+<aside>Never take a customer's money while the amber strip shows: that sale would not be in your books.</aside>
+
+<h2 id="c22">22. Settings, One By One</h2>
+<p>What you see depends on your role; some lines are for the owner only.</p>
+<h3>Business</h3>
+<table>
+<tr><th>Setting</th><th>What it is</th></tr>
+<tr><td>Business Name, Access</td><td>Your name with us, and until when the app is active</td></tr>
+<tr><td>Address, Phone, FSSAI Number</td><td>Printed on the bill</td></tr>
+<tr><td>Business Hours</td><td>Used for a forgotten clock-out</td></tr>
+<tr><td>GST On Bills, GSTIN, GST Rate, Menu Prices</td><td>Whether prices include GST or it goes on top. A change counts from today</td></tr>
+<tr><td>Owners</td><td>Partners with a Master PIN of their own</td></tr>
+<tr><td>Business Brand</td><td>The logo at the top, for light and dark, and the home screen icon</td></tr>
+</table>
+<h3>Billing</h3>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/billing-settings.jpg" alt="Billing settings"><figcaption>Settings > Billing: green is on, red is off</figcaption></figure>
+<table>
+<tr><th>Setting</th><th>What it is</th></tr>
+<tr><td>Drawer Day Required</td><td>No bill before Open Day</td></tr>
+<tr><td>Service Charge, Service Percent</td><td>On table bills. It is voluntary: take it off if a guest asks</td></tr>
+<tr><td>Round Off To ₹1</td><td>Totals in whole rupees</td></tr>
+<tr><td>Payments: Take Cash, Take UPI, Take Card</td><td>The ways you accept</td></tr>
+<tr><td>UPI QR Code, UPI Received</td><td>Your UPI ID for the QR code, and asking staff to confirm the money. Check the name on a phone before the first use</td></tr>
+<tr><td>Customers On Bills, Ask For Customer</td><td>Customers on the bill, and a reminder to ask</td></tr>
+<tr><td>Customer Dues, Dues Limit</td><td>Pay later, and the most one customer may owe</td></tr>
+<tr><td>Place Order, Pay Later</td><td>Eat first, pay at the end</td></tr>
+<tr><td>Tables, Table List</td><td>Your tables and areas</td></tr>
+<tr><td>Order Types, Packing Charge</td><td>Dine In, Takeaway and Parcel, and a charge for packing</td></tr>
+</table>
+<h3>Bills And Printing</h3>
+<table>
+<tr><th>Setting</th><th>What it is</th></tr>
+<tr><td>Printer, Paper, Printer Check</td><td>The bill printer, its paper width and a test</td></tr>
+<tr><td>Print Each Bill, Cash Drawer</td><td>Print by itself, and open the drawer on cash bills</td></tr>
+<tr><td>Bill Design: Bill Top, Bill Logo, Bill Footer, Bill Preview</td><td>How your bill looks. The Bill Logo and Bill Top are the same on every device; a message says when a new logo is saved or removed</td></tr>
+<tr><td>Day End Header</td><td>The top of the Day End report</td></tr>
+<tr><td>Kitchen Slips, Kitchen Printer, Kitchen Paper</td><td>Slips for the kitchen, and their printer</td></tr>
+</table>
+<h3>Offers And Rewards (on its own page)</h3>
+<table>
+<tr><th>Setting</th><th>What it is</th></tr>
+<tr><td>Offers, Coupon Codes, Staff Discount</td><td>What is given, by which code, and how much by hand</td></tr>
+<tr><td>Celebration</td><td>Confetti on the customer app's startup cards</td></tr>
+<tr><td>Rewards, Reward Rules, Smallest Bill, Birthday Reward, Tiers</td><td>How points are earned and used</td></tr>
+<tr><td>Points Reminder, Frequency</td><td>Reminds app customers of their points, and how often</td></tr>
+</table>
+<h3>Customer App</h3>
+<table>
+<tr><th>Setting</th><th>What it is</th></tr>
+<tr><td>Customer Messages</td><td>Notifications, startup cards and menu banners</td></tr>
+<tr><td>Birthday Wish, Anniversary Wish</td><td>The words and banner of the wishes</td></tr>
+<tr><td>Bill Message, Offer Message, Dues Reminder, Dues Received</td><td>The words of the WhatsApp messages</td></tr>
+<tr><td>App Code Message, App Code With Bill</td><td>The sign-in code, on its own or with the bill</td></tr>
+<tr><td>Online Menu, Online Offers, Online Key</td><td>Your menu and offers on your own website</td></tr>
+</table>
+<h3>Tablets</h3>
+<p>On a phone it is called Devices.</p>
+<figure><img loading="lazy" width="1280" height="749" src="pictures/tablets.jpg" alt="Tablets"><figcaption>Settings > Tablets: every device of the business. Tap one for more, or to remove it</figcaption></figure>
+<table>
+<tr><th>Setting</th><th>What it is</th></tr>
+<tr><td>Tablets</td><td>Every device of the business; the owner can remove a lost one</td></tr>
+<tr><td>Tablet Name, Bill Series</td><td>This device's name and letter</td></tr>
+<tr><td>Uploads, Last Checked</td><td>What waits for the server, and when it was last reached</td></tr>
+<tr><td>Keep Screen On</td><td>The screen doesn't go dark while the app is open</td></tr>
+<tr><td>Practice Mode, Practice Data</td><td>For training</td></tr>
+</table>
+<h3>Account And About</h3>
+<p>Staff see it as About.</p>
+<table>
+<tr><th>Setting</th><th>What it is</th></tr>
+<tr><td>User Manual</td><td>This manual, under Help: Read opens it here, Download saves it as a PDF. The open book at the top of every page opens that page's chapter</td></tr>
+<tr><td>Signed In As, Sign-In History, Sign Out</td><td>The business's login on this device</td></tr>
+<tr><td>Activity Log</td><td>Who changed what, and when: prices, settings, staff, PINs, exports</td></tr>
+<tr><td>Version, Last Crash</td><td>Tell us these when you ask for help</td></tr>
+<tr><td>Terms Of Use, Privacy Policy, Refund Policy, Delete Account, Grievance Officer</td><td>The legal pages and whom to write to</td></tr>
+<tr><td>Made By, Open Source</td><td>About us, and thanks</td></tr>
+</table>
+
+<h2 id="c23">23. Keeping It Safe</h2>
+<ul>
+<li>Put a screen lock on every tablet and phone.</li>
+<li>Give each person their own PIN. A shared PIN means nobody can tell who did what.</li>
+<li>Look at the Activity Log, the Refunds report and the Discounts report once a week.</li>
+<li>Install app updates when they come. Before one, see that Settings says All Uploaded.</li>
+<li>Customers' numbers and staff papers are private. Share an export only when it is needed, and delete it after.</li>
+<li>We never ask for your PIN, your password or a code. If someone does, don't give it, and tell us.</li>
+</ul>
+<h3>A tablet is lost, stolen or broken</h3>
+<ol>
+<li>On another device: Settings > Tablets, tap the lost one, remove it and type a reason.</li>
+<li>Change the account password; write to us for help with it.</li>
+<li>Sign in on the new tablet. It gets a new letter, and everything that had been uploaded comes back.</li>
+</ol>
+<aside>Bills that were still waiting on the lost tablet can't be brought back. This is why All Uploaded matters every night.</aside>
+<h3>Signing out</h3>
+<p>Signing out clears this device's copy. The app allows it only when no order is open and everything is uploaded. For the next person at the counter use Switch, not Sign Out.</p>
+
+<h2 id="c24">24. When Something Goes Wrong</h2>
+<table>
+<tr><th>You see</th><th>Do this</th></tr>
+<tr><td>Open The Cash Drawer First</td><td>Tap Open Day and type the cash in the drawer.</td></tr>
+<tr><td>Close The Earlier Drawer Day First</td><td>Close Day for the earlier day, then Open Day.</td></tr>
+<tr><td>Billing Is Off: Connect To The Internet</td><td>The device was offline for 7 days. Connect it, then tap Check Now in Settings > Tablets.</td></tr>
+<tr><td>Billing Is Off: The Tablet's Clock Was Moved Back</td><td>Set the date and time to automatic in Android, then connect.</td></tr>
+<tr><td>Billing Is Off: Access Has Ended</td><td>Write to us. Your data is safe and can still be seen.</td></tr>
+<tr><td>Bills Not Uploaded</td><td>Check the Wi-Fi, then tap Upload Now. If it stays, note the words beside Why and write to us.</td></tr>
+<tr><td>Server Not Reachable</td><td>Go on billing. It uploads by itself later.</td></tr>
+<tr><td>Signed Out, Sign In Again</td><td>The owner signs in again with the account password. Nothing is lost.</td></tr>
+<tr><td>PIN locked</td><td>Wait 5 minutes, or the owner sets a new PIN.</td></tr>
+<tr><td>An item isn't on New Bill</td><td>In Menu > Items, see whether it was removed, or its category is switched off.</td></tr>
+<tr><td>An offer doesn't come</td><td>Check its days, hours, limits and whether the bill has what it needs.</td></tr>
+<tr><td>A page is missing</td><td>Your role doesn't have it. Ask the owner.</td></tr>
+<tr><td>The drawer is short or over</td><td>Count again. Then look for a cash bill that was paid by UPI, a Cash Out not recorded, or wrong change.</td></tr>
+</table>
+<h3>Getting help</h3>
+<p>Write to <b>banijyiq@gmail.com</b> with your business name, the device's letter, the app version, what you did, and the words on the screen. A picture of the screen helps; cover customers' numbers. Never send a PIN or a password.</p>
+</main></div></body></html>
